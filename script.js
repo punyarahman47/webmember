@@ -1,4 +1,4 @@
-const GAS_URL = "ISI_URL_WEB_APP_APPS_SCRIPT_ANDA_DISINI";
+const GAS_URL = "https://script.google.com/macros/library/d/14OR0W8c71SvuiJI3mIavVolkCS-ajUzEeUBn4mpssWmbIsSa8faM_1LA/2";
 
 async function daftarMember() {
     const data = {
