@@ -1,24 +1,19 @@
-<form id="registerForm">
-    <input type="text" id="nama" placeholder="Nama Lengkap" required>
-    <input type="text" id="wa" placeholder="No WhatsApp">
-    <input type="email" id="email" placeholder="Email">
-    <input type="text" id="username" placeholder="Username">
-    <input type="password" id="password" placeholder="Password">
-    <button type="submit">Daftar</button>
-</form>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Member Area - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="login-box">
+        <h2>Masuk Member Area</h2>
+        <input type="text" id="user" placeholder="Username">
+        <input type="password" id="pass" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p><a href="#" onclick="showRegister()">Daftar Akun Baru</a></p>
+    </div>
 
-<script>
-    document.getElementById('registerForm').onsubmit = async (e) => {
-        e.preventDefault();
-        const data = {
-            action: "register",
-            nama: document.getElementById('nama').value,
-            // ... (ambil nilai lainnya)
-        };
-        await fetch('URL_GOOGLE_APPS_SCRIPT_ANDA', {
-            method: 'POST',
-            body: JSON.stringify(data)
-        });
-        alert('Silahkan transfer ke BCA 6000-4248-01 a/n Abdul Rahman');
-    };
-</script>
+    <script src="script.js"></script>
+</body>
+</html>
